@@ -9,6 +9,7 @@ on:
       - "README.md"
       - "CONTRIBUTING.md"
       - "MAINTENANCE.md"
+      - ".github/workflows/link-check.yml"
 
 permissions:
   contents: read
@@ -20,10 +21,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: lycheeverse/lychee-action@v2
         with:
+          # BMVC connectivity and the Taylor & Francis 403 were reproduced on Actions.
+          # Keep both canonical reader-facing links and exclude only those exact URLs.
           args: >-
             --verbose --no-progress --accept 200,202,206,429
             --exclude '^https://doi.org/10.(1145|1609|3390)/'
             --exclude '^https://vbn.aau.dk/'
             --exclude '^https://www.sciencedirect.com/'
+            --exclude '^https://proceedings[.]bmvc2023[.]org/46/$'
+            --exclude '^https://doi[.]org/10[.]1080/13682199[.]2026[.]2625613$'
             README.md CONTRIBUTING.md MAINTENANCE.md
           fail: true
