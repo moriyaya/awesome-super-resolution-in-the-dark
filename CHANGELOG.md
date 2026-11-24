@@ -2,6 +2,12 @@
 
 All notable curation changes are documented here.
 
+## 2026-11-24
+
+- Added ten 2026 papers across single-image, face, and specialized low-light super-resolution.
+- Updated GTFMN from its preprint to the ICASSP proceedings and kept the open preprint link.
+- Filled two earlier gaps with DP3DF (AAAI 2023) and LFSRNet (2025).
+
 ## 2026-08-15
 
 - Reframed the README as a modality-aware research map.

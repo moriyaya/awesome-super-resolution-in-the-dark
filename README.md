@@ -5,7 +5,7 @@
 ### A research map for low-light image and video super-resolution
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/curated%20works-24-8A2BE2)](#papers-by-setting)
+[![Works](https://img.shields.io/badge/curated%20works-36-8A2BE2)](#papers-by-setting)
 [![Datasets](https://img.shields.io/badge/task--specific%20datasets-7-0B6E99)](#datasets-and-benchmarks)
 [![Maintenance](https://img.shields.io/badge/maintenance-evidence--based-2EA44F)](MAINTENANCE.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-blue.svg)](LICENSE)
@@ -37,7 +37,7 @@
 
 **Intentionally separated:** low-light face SR and domain-specific imaging are valuable but use different priors and data protocols, so they appear in their own track. Generic LLIE, ordinary SR, and simple cascades are not listed as core methods unless they establish a benchmark or directly inform the joint task.
 
-**Resource labels:** **Code** = author-maintained runnable release; **Repository** = author repository exists but is incomplete/minimal; **Announced** = relevant implementation is promised; **—** = no author-maintained release located at curation time.
+**Resource labels:** **Code** = author-maintained runnable release; **Repository** = author repository exists but is incomplete/minimal; **Announced** = relevant implementation is promised; **On request** = the paper directs readers to contact the authors for code; **—** = no author-maintained release located at curation time.
 
 ## Research map
 
@@ -63,18 +63,27 @@ flowchart LR
 | **Joint direct reconstruction** | Learn one LLLR → NLHR mapping; avoid cascade error accumulation | LSR, RELIEF, JLSN |
 | **Illumination / reflectance decoupling** | Treat luminance and detail as related but distinct signals | BrZoNet, UltraIS, LoLiSRFlow |
 | **Prior-guided reconstruction** | Introduce semantic, codebook, frequency, or degradation priors | TriCo, MSIRNet, DTP, DARE |
+| **One-step generative restoration** | Adapt a diffusion or flow-matching update to the input degradation | DARE, RASR, DeLang-SR |
 | **Sensor-aware fusion** | Preserve RAW radiance information while using sRGB/ISP cues | JSLNet, SRRIIE |
 | **Temporal and event-assisted recovery** | Use complementary frames or high-contrast event streams | DFEVSR, VSRELL, RetinexEVSR |
 | **Face-specific restoration** | Preserve identity, structure, and texture under coupled face degradation | IC-FSRDENet, DiffLLFace |
 
 ## Papers by setting
 
+*Last literature search: 24 November 2026 · 15 papers from 2026.*
+
 ### 1. Single-image, natural-scene LLSR
 
 | Year | Method | Paper | Venue | Key contribution | Resources |
 |---:|---|---|---|---|---|
+| 2026 | DeLang-SR | [Decoupling Direction and Magnitude: Language-Steered Flow Matching for Super-Resolution in the Dark](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 (poster) | Language-conditioned one-step flow matching with spatially adaptive update strength | [Code & weights](https://github.com/moriyaya/DeLang-SR) |
+| 2026 | RASR | [RASR: Retinex-Guided Adaptive One-Step Diffusion for Low-Light Image Super-Resolution](https://doi.org/10.3390/s26185811) | Sensors 2026 | Retinex decomposition and a per-image timestep for one-step restoration | On request |
+| 2026 | IPCMoE | [Integrating Perceptual Cues with Mixture-of-Experts for Low-Light Image Restoration](https://doi.org/10.1016/j.neunet.2026.108915) | Neural Networks 2026 | Perceptual routing and task-specific experts, with a joint enhancement and SR variant | — |
+| 2026 | SNOC | [SNOC: Subtle Nested Objective Configuration for Joint Ultra-Low-Light Enhancement and Super-Resolution](https://doi.org/10.1145/3805622.3810773) | ACM ICMR 2026 | Nested optimization with adaptive objective selection for ultra-dark inputs | — |
+| 2026 | — | [Illumination-Adaptive Super-Resolution Enhancement for Low-Light Images Based on Vision Transformers and Human Visual Contrast Sensitivity Modeling](https://doi.org/10.64972/jaat.2026v4.292p26:346-356) | Journal of Applied Automation Technologies 2026 | Illumination-aware Transformer trained with a contrast-sensitivity loss | — |
 | 2026 | DTP | [Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution](https://arxiv.org/abs/2603.27301) | ICME 2026 | Frequency decoupling with dedicated luminance and texture paths | [Code](https://github.com/JXVision/DTP) |
-| 2026 | GTFMN | [Guided Texture and Feature Modulation Network for Low-Light Image Enhancement and Super-Resolution](https://arxiv.org/abs/2601.19157) | arXiv 2026 | Illumination-guided modulation of texture reconstruction | — |
+| 2026 | — | [Low-light image super-resolution reconstruction algorithm based on enhanced feature maps](https://doi.org/10.1080/13682199.2026.2625613) | The Imaging Science Journal 2026 | Illumination correction and edge-preserving color reconstruction | — |
+| 2026 | GTFMN | [GTFMN: Guided Texture and Feature Modulation Network for Low-Light Image Enhancement and Super-Resolution](https://doi.org/10.1109/ICASSP55912.2026.11464068) | ICASSP 2026 | Illumination-guided modulation of texture reconstruction | [Preprint](https://arxiv.org/abs/2601.19157) |
 | 2025 | DARE | [Degradation-Aware One-Step Diffusion Model for Content-Sensitive Super-Resolution in the Dark](https://doi.org/10.1145/3746027.3755853) | ACM MM 2025 | One-step diffusion with degradation-aware LoRA and content priors | [Code](https://github.com/csmty/DARE) |
 | 2025 | UltraIS | [A Dual-Stream-Modulated Learning Framework for Illuminating and Super-Resolving Ultra-Dark Images](https://doi.org/10.1109/TNNLS.2024.3409056) | IEEE TNNLS 2025 | Illumination-semantic dual modulation and resolution-sensitive merging | [Code](https://github.com/moriyaya/UltraIS) |
 | 2024 | LoLiSRFlow | [Joint Single Image Low-light Enhancement and Super-resolution via Cross-scale Transformer-based Conditional Flow](https://arxiv.org/abs/2402.18871) | arXiv 2024 | Conditional-flow modeling of one-to-many LLLR restoration | [Repository](https://github.com/Yueziyu/LoLiSRFlow) |
@@ -95,13 +104,17 @@ flowchart LR
 | 2026 | RetinexEVSR | [Seeing the Unseen: Zooming in the Dark with Event Cameras](https://doi.org/10.1609/aaai.v40i7.37478) | AAAI 2026 | Low-light RGB video + events → HR video | [Code](https://github.com/DachunKai/RetinexEVSR) |
 | 2026 | VSRELL | [VSRELL: A Simple Baseline for Video Super-Resolution and Enhancement in Low-Light Environment](https://openaccess.thecvf.com/content/CVPR2026/html/Hui_VSRELL_A_Simple_Baseline_for_Video_Super-Resolution_and_Enhancement_in_CVPR_2026_paper.html) | CVPR 2026 | LLLR video → well-illuminated HR video | [Announced](https://github.com/373hdj/VSRELL) |
 | 2025 | BIRE / BIPNet | [Burst Image Restoration and Enhancement](https://doi.org/10.1109/TPAMI.2024.3356188) | IEEE TPAMI 2025 | Includes low-light burst SR protocol on SID-SR | [Code](https://github.com/akshaydudhane16/BIPNet) |
+| 2023 | DP3DF | [Deep Parametric 3D Filters for Joint Video Denoising and Illumination Enhancement in Video Super Resolution](https://doi.org/10.1609/aaai.v37i3.25409) | AAAI 2023 | Noisy LLLR video → denoised, well-illuminated HR video | [Code](https://github.com/xiaogang00/DP3DF) |
 | 2023 | DFEVSR | [Dual Feature Enhanced Video Super-Resolution Network Based on Low-Light Scenarios](https://doi.org/10.1016/j.image.2023.116984) | Signal Processing: Image Communication 2023 | Low-light industrial video → HR video | — |
 
 ### 3. Low-light face super-resolution
 
 | Year | Method | Paper | Venue | Key contribution | Resources |
 |---:|---|---|---|---|---|
+| 2026 | PASDiff | [PASDiff: Physics-Aware Semantic Guidance for Joint Real-World Low-Light Face Enhancement and Restoration](https://doi.org/10.1007/978-3-032-36987-1_7) | ECCV 2026 | Blind face restoration with low light and variable downsampling among the evaluated degradations | [Code & data](https://github.com/YlNi26/PASDiff) |
+| 2026 | — | [Decoupled Feature Learning with Residual Spatial–Channel Attention for Low-Light Robust Face Super-Resolution](https://doi.org/10.1007/s40009-026-02380-8) | National Academy Science Letters 2026 | GAN with spatial and channel attention for low-light face SR | — |
 | 2026 | DiffLLFace | [Learning Alternate Illumination-Diffusion Adaptation for Low-Light Face Super-Resolution and Beyond](https://doi.org/10.1109/TIP.2026.3671638) | IEEE TIP 2026 | Alternate illumination-diffusion adaptation with Fourier enhancement | [Code](https://github.com/KaishengPang/DiffLLFace) |
+| 2025 | LFSRNet | [A deep learning network for joint low-light enhancement and face super-resolution](https://doi.org/10.11992/tis.202406029) | CAAI Transactions on Intelligent Systems 2025 | Feature-filtered upsampling and a masked loss for facial details | — |
 | 2024 | IC-FSRDENet | [Low-Light Face Super-resolution via Illumination, Structure, and Texture Associated Representation](https://doi.org/10.1609/aaai.v38i6.28339) | AAAI 2024 | Mutual illumination/structure learning and diffusion detail enhancement | [Code](https://github.com/wcy-cs/IC-FSRDENet) |
 | 2024 | Bi-factor DD | [Watch You Under Low-Resolution and Low-Illumination: Face Enhancement via Bi-Factor Degradation Decoupling](https://doi.org/10.1109/TCSVT.2023.3325357) | IEEE TCSVT 2024 | Separates illumination and resolution degradation factors | — |
 | 2024 | LFRNet | [Low-Light Face Super-Resolution With Light Frequency Representation](https://doi.org/10.1109/AIPMV62663.2024.10692293) | AIPMV 2024 | Light-frequency representation for face detail recovery | — |
@@ -110,6 +123,8 @@ flowchart LR
 
 | Year | Paper | Venue | Why it is separate | Resources |
 |---:|---|---|---|---|
+| 2026 | [Lightweight Super-Resolution Network for UAV Oblique Photography with Integrated Low-Light Enhancement](https://doi.org/10.1109/ICIA69307.2026.11780102) | IEEE ICIA 2026 | Application-specific super-resolution for UAV oblique photography | — |
+| 2026 | [Unfolding Degradation-Aware Transformer for Low-Light Hyperspectral Image Super-Resolution](https://doi.org/10.1109/TCI.2026.3677782) | IEEE TCI 2026 | Hyperspectral–multispectral fusion under low illumination | — |
 | 2022 | [JSENet: A Deep Convolutional Neural Network for Joint Image Super-Resolution and Enhancement](https://doi.org/10.1016/j.neucom.2021.12.071) | Neurocomputing 2022 | General color/contrast enhancement plus SR; not exclusively low-light | — |
 | 2021 | [Low-Light-Level Image Super-Resolution Reconstruction Based on a Multi-Scale Features Extraction Network](https://doi.org/10.3390/photonics8080321) | Photonics 2021 | Low-light-level detector and grayscale/colorization setting | — |
 
