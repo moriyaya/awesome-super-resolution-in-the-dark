@@ -2,6 +2,11 @@
 
 All notable curation changes are documented here.
 
+## 2026-11-27
+
+- Added two cognition-guided low-light SR papers from ICASSP 2026 and Information Fusion (January 2027 issue, available online in 2026).
+- Backfilled PEIE-Net (Acta Electronica Sinica 2025), which includes a RELLISUR evaluation.
+
 ## 2026-11-24
 
 - Added ten 2026 papers across single-image, face, and specialized low-light super-resolution.

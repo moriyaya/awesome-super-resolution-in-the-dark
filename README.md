@@ -5,7 +5,7 @@
 ### A research map for low-light image and video super-resolution
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/curated%20works-36-8A2BE2)](#papers-by-setting)
+[![Works](https://img.shields.io/badge/curated%20works-39-8A2BE2)](#papers-by-setting)
 [![Datasets](https://img.shields.io/badge/task--specific%20datasets-7-0B6E99)](#datasets-and-benchmarks)
 [![Maintenance](https://img.shields.io/badge/maintenance-evidence--based-2EA44F)](MAINTENANCE.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-blue.svg)](LICENSE)
@@ -70,22 +70,25 @@ flowchart LR
 
 ## Papers by setting
 
-*Last literature search: 24 November 2026 · 15 papers from 2026.*
+*Last literature search: 27 November 2026 · 16 papers from 2026.*
 
 ### 1. Single-image, natural-scene LLSR
 
 | Year | Method | Paper | Venue | Key contribution | Resources |
 |---:|---|---|---|---|---|
+| 2027 | Cognition–Vision Fusion | [Bridging the semantic gap in extreme degradation: A cognition-vision synergistic fusion framework for coupled low-light super-resolution](https://doi.org/10.1016/j.inffus.2026.104623) | Information Fusion 2027 (available online in 2026) | EEG-derived priors guide diffusion restoration with image-only inference | — |
 | 2026 | DeLang-SR | [Decoupling Direction and Magnitude: Language-Steered Flow Matching for Super-Resolution in the Dark](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 (poster) | Language-conditioned one-step flow matching with spatially adaptive update strength | [Code & weights](https://github.com/moriyaya/DeLang-SR) |
 | 2026 | RASR | [RASR: Retinex-Guided Adaptive One-Step Diffusion for Low-Light Image Super-Resolution](https://doi.org/10.3390/s26185811) | Sensors 2026 | Retinex decomposition and a per-image timestep for one-step restoration | On request |
 | 2026 | IPCMoE | [Integrating Perceptual Cues with Mixture-of-Experts for Low-Light Image Restoration](https://doi.org/10.1016/j.neunet.2026.108915) | Neural Networks 2026 | Perceptual routing and task-specific experts, with a joint enhancement and SR variant | — |
 | 2026 | SNOC | [SNOC: Subtle Nested Objective Configuration for Joint Ultra-Low-Light Enhancement and Super-Resolution](https://doi.org/10.1145/3805622.3810773) | ACM ICMR 2026 | Nested optimization with adaptive objective selection for ultra-dark inputs | — |
 | 2026 | — | [Illumination-Adaptive Super-Resolution Enhancement for Low-Light Images Based on Vision Transformers and Human Visual Contrast Sensitivity Modeling](https://doi.org/10.64972/jaat.2026v4.292p26:346-356) | Journal of Applied Automation Technologies 2026 | Illumination-aware Transformer trained with a contrast-sensitivity loss | — |
+| 2026 | — | [Cognition-Enhanced One-Step Diffusion Model for Degradation-Aware Super-Resolution in the Dark](https://doi.org/10.1109/ICASSP55912.2026.11463796) | ICASSP 2026 | Cognition-guided one-step diffusion for low-light SR | — |
 | 2026 | DTP | [Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution](https://arxiv.org/abs/2603.27301) | ICME 2026 | Frequency decoupling with dedicated luminance and texture paths | [Code](https://github.com/JXVision/DTP) |
 | 2026 | — | [Low-light image super-resolution reconstruction algorithm based on enhanced feature maps](https://doi.org/10.1080/13682199.2026.2625613) | The Imaging Science Journal 2026 | Illumination correction and edge-preserving color reconstruction | — |
 | 2026 | GTFMN | [GTFMN: Guided Texture and Feature Modulation Network for Low-Light Image Enhancement and Super-Resolution](https://doi.org/10.1109/ICASSP55912.2026.11464068) | ICASSP 2026 | Illumination-guided modulation of texture reconstruction | [Preprint](https://arxiv.org/abs/2601.19157) |
 | 2025 | DARE | [Degradation-Aware One-Step Diffusion Model for Content-Sensitive Super-Resolution in the Dark](https://doi.org/10.1145/3746027.3755853) | ACM MM 2025 | One-step diffusion with degradation-aware LoRA and content priors | [Code](https://github.com/csmty/DARE) |
 | 2025 | UltraIS | [A Dual-Stream-Modulated Learning Framework for Illuminating and Super-Resolving Ultra-Dark Images](https://doi.org/10.1109/TNNLS.2024.3409056) | IEEE TNNLS 2025 | Illumination-semantic dual modulation and resolution-sensitive merging | [Code](https://github.com/moriyaya/UltraIS) |
+| 2025 | PEIE-Net | [Progressive Edge-Aware Interactive Network for Multi-Degraded Low-Light Image Enhancement](https://www.ejournal.org.cn/en/article/doi/10.12263/DZXB.20240375) | Acta Electronica Sinica 2025 | Edge-aware enhancement with joint low-light SR evaluation on RELLISUR | — |
 | 2024 | LoLiSRFlow | [Joint Single Image Low-light Enhancement and Super-resolution via Cross-scale Transformer-based Conditional Flow](https://arxiv.org/abs/2402.18871) | arXiv 2024 | Conditional-flow modeling of one-to-many LLLR restoration | [Repository](https://github.com/Yueziyu/LoLiSRFlow) |
 | 2024 | JSLNet | [Joint Image Super-resolution and Low-light Enhancement in the Dark](https://openaccess.thecvf.com/content/ACCV2024/html/Zhou_Joint_Image_Super-resolution_and_Low-light_Enhancement_in_the_Dark_ACCV_2024_paper.html) | ACCV 2024 | RAW/sRGB dual input and cross-frequency fusion | [Code & data](https://github.com/flyhu2/DarkSR) |
 | 2024 | TriCo | [Enhancing Images with Coupled Low-Resolution and Ultra-Dark Degradations: A Tri-level Learning Framework](https://doi.org/10.1145/3664647.3681682) | ACM MM 2024 | Tri-level cooperative optimization, PGR training, and IHEM | [Code](https://github.com/moriyaya/TriCo) |
