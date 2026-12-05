@@ -2,6 +2,12 @@
 
 All notable curation changes are documented here.
 
+## 2026-12-04
+
+- Added the SIGGRAPH Asia 2026 smartphone multi-reference SR paper with real low-light examples.
+- Added GenMFSR, a physics-driven low-light camera study, ESR-LEFuse, VERI, and the IEEE TCI RGB/NIR burst paper.
+- Updated DTP to its official ICME proceedings DOI and retained the arXiv link.
+
 ## 2026-11-27
 
 - Added two cognition-guided low-light SR papers from ICASSP 2026 and Information Fusion (January 2027 issue, available online in 2026).
