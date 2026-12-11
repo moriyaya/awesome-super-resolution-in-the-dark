@@ -5,7 +5,7 @@
 ### A research map for low-light image and video super-resolution
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/curated%20works-45-8A2BE2)](#papers-by-setting)
+[![Works](https://img.shields.io/badge/curated%20works-49-8A2BE2)](#papers-by-setting)
 [![Datasets](https://img.shields.io/badge/task--specific%20datasets-7-0B6E99)](#datasets-and-benchmarks)
 [![Maintenance](https://img.shields.io/badge/maintenance-evidence--based-2EA44F)](MAINTENANCE.md)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-blue.svg)](LICENSE)
@@ -70,14 +70,14 @@ flowchart LR
 
 ## Papers by setting
 
-*Last literature search: 4 December 2026 · 19 papers from 2026.*
+*Last literature search: 11 December 2026 · 21 papers from 2026.*
 
 ### 1. Single-image, natural-scene LLSR
 
 | Year | Method | Paper | Venue | Key contribution | Resources |
 |---:|---|---|---|---|---|
 | 2027 | Cognition–Vision Fusion | [Bridging the semantic gap in extreme degradation: A cognition-vision synergistic fusion framework for coupled low-light super-resolution](https://doi.org/10.1016/j.inffus.2026.104623) | Information Fusion 2027 (available online in 2026) | EEG-derived priors guide diffusion restoration with image-only inference | — |
-| 2026 | DeLang-SR | [Decoupling Direction and Magnitude: Language-Steered Flow Matching for Super-Resolution in the Dark](https://arxiv.org/abs/2611.10485) | NeurIPS 2026 (poster) | Language-conditioned one-step flow matching with spatially adaptive update strength | [Code & weights](https://github.com/moriyaya/DeLang-SR) |
+| 2026 | DeLang-SR | [Decoupling Direction and Magnitude: Language-Steered Flow Matching for Super-Resolution in the Dark](https://arxiv.org/abs/2611.10485) | [NeurIPS 2026 (poster)](https://neurips.cc/virtual/2026/loc/sydney/poster/149168) | Language-conditioned one-step flow matching with spatially adaptive update strength | [Code & weights](https://github.com/moriyaya/DeLang-SR) |
 | 2026 | RASR | [RASR: Retinex-Guided Adaptive One-Step Diffusion for Low-Light Image Super-Resolution](https://doi.org/10.3390/s26185811) | Sensors 2026 | Retinex decomposition and a per-image timestep for one-step restoration | On request |
 | 2026 | IPCMoE | [Integrating Perceptual Cues with Mixture-of-Experts for Low-Light Image Restoration](https://doi.org/10.1016/j.neunet.2026.108915) | Neural Networks 2026 | Perceptual routing and task-specific experts, with a joint enhancement and SR variant | — |
 | 2026 | SNOC | [SNOC: Subtle Nested Objective Configuration for Joint Ultra-Low-Light Enhancement and Super-Resolution](https://doi.org/10.1145/3805622.3810773) | ACM ICMR 2026 | Nested optimization with adaptive objective selection for ultra-dark inputs | — |
@@ -98,6 +98,7 @@ flowchart LR
 | 2024 | SRRIIE | [Super-Resolving Real-world Image Illumination Enhancement: A New Dataset and a Conditional Diffusion Model](https://arxiv.org/abs/2410.12961) | arXiv 2024 | Real RAW benchmark and conditionally guided diffusion | [Code & data](https://github.com/Yaofang-Liu/Super-Resolving) |
 | 2023 | JLSN | [Joint Low-light Enhancement and Super Resolution with Image Underexposure Level Guidance](https://proceedings.bmvc2023.org/46/) | BMVC 2023 | Underexposure estimation and multi-scale sampling for generalization | — |
 | 2023 | RELIEF | [Joint Low-Light Image Enhancement and Super-Resolution with Transformers](https://vbn.aau.dk/files/751780650/relief_scia2023_camera_ready.pdf) | SCIA 2023 | Hierarchical Transformer with efficient cross-shaped attention | — |
+| 2023 | — | [基于流模型的低照度超分辨率重建 (Flow-Based Low-Light Super-Resolution Reconstruction)](https://cjournal.hep.com.cn/1000-5846/CN/10.16197/j.cnki.lnunse.2023.03.009) | Journal of Liaoning University (Natural Sciences Edition) 2023 | Conditional normalizing flow for low-light LR to normally exposed HR reconstruction | — |
 | 2022 | LSR | [LSR: Lightening Super-Resolution Deep Network for Low-Light Image Enhancement](https://doi.org/10.1016/j.neucom.2022.08.025) | Neurocomputing 2022 | Iterative back-projection for lightening and SR | — |
 
 ### 2. Burst, video, and event-assisted LLSR
@@ -127,6 +128,8 @@ flowchart LR
 
 | Year | Paper | Venue | Why it is separate | Resources |
 |---:|---|---|---|---|
+| 2026 | [Content Adaptive Hierarchical Parallel Feature Extraction Network for guided thermal image super resolution](https://doi.org/10.1016/j.infrared.2026.106913) | Infrared Physics & Technology 2026 | RGB-guided thermal SR evaluated on MFNet Night at ×8 | [Repository](https://github.com/hvxxeo927/CAHPFNet-ThermalSR) (README only) |
+| 2026 | [Deep Learning for Low-Light Vision: An Efficient Infrared–Visible Fusion Approach](https://doi.org/10.3390/app16104737) | Applied Sciences 2026 | RGB-guided infrared SR evaluated on HDRT-Night at ×8; infrared–visible fusion uses a separate output head | — |
 | 2026 | [Dual-Camera Multi-Reference Smartphone Super-Resolution](https://doi.org/10.1145/3829340.3842303) | SIGGRAPH Asia 2026 | Smartphone reference SR includes real low-light examples and retains the anchor exposure | [Project](https://dual-camera-multi-ref-sr.github.io/) |
 | 2026 | [Lightweight Super-Resolution Network for UAV Oblique Photography with Integrated Low-Light Enhancement](https://doi.org/10.1109/ICIA69307.2026.11780102) | IEEE ICIA 2026 | Application-specific super-resolution for UAV oblique photography | — |
 | 2026 | [Unfolding Degradation-Aware Transformer for Low-Light Hyperspectral Image Super-Resolution](https://doi.org/10.1109/TCI.2026.3677782) | IEEE TCI 2026 | Hyperspectral–multispectral fusion under low illumination | — |
@@ -134,6 +137,7 @@ flowchart LR
 | 2026 | [Physics-driven cascaded low-light full-color imaging under extreme light conditions](https://doi.org/10.1016/j.optlaseng.2025.109556) | Optics and Lasers in Engineering 2026 | Custom low-light camera with point-spread-function-guided SR | — |
 | 2025 | [ESR-LEFuse: Hybrid Infrared and Visible Image Fusion and Super Resolution for Low-Light Imaging](https://doi.org/10.1109/ICSPS66615.2025.11347923) | IEEE ICSPS 2025 | Joint infrared–visible fusion and ×4 SR for nighttime imaging | — |
 | 2024 | [Scene recovery: Combining visual enhancement and resolution improvement](https://doi.org/10.1016/j.patcog.2024.110529) | Pattern Recognition 2024 | Variational visibility enhancement and SR evaluated across several degradations, including low illumination | — |
+| 2022 | [High Dynamic Range and Super-Resolution from Raw Image Bursts](https://doi.org/10.1145/3528223.3530180) | ACM TOG / SIGGRAPH 2022 | Joint HDR and ×4 SR from exposure-bracketed RAW bursts, including handheld night captures | [Project](https://teboli.github.io/hdr_sr_raw_burst/) |
 | 2022 | [JSENet: A Deep Convolutional Neural Network for Joint Image Super-Resolution and Enhancement](https://doi.org/10.1016/j.neucom.2021.12.071) | Neurocomputing 2022 | General color/contrast enhancement plus SR; not exclusively low-light | — |
 | 2021 | [Low-Light-Level Image Super-Resolution Reconstruction Based on a Multi-Scale Features Extraction Network](https://doi.org/10.3390/photonics8080321) | Photonics 2021 | Low-light-level detector and grayscale/colorization setting | — |
 

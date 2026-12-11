@@ -2,6 +2,12 @@
 
 All notable curation changes are documented here.
 
+## 2026-12-11
+
+- Added two 2026 specialized papers with nighttime ×8 thermal or infrared SR evaluations. Marked CAHPFNet-ThermalSR's author repository as README-only.
+- Backfilled a 2023 normalizing-flow method for joint low-light SR and a SIGGRAPH 2022 joint HDR and RAW burst SR paper evaluated on night captures.
+- Linked DeLang-SR to the official NeurIPS poster.
+
 ## 2026-12-04
 
 - Added the SIGGRAPH Asia 2026 smartphone multi-reference SR paper with real low-light examples.
