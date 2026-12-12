@@ -4,7 +4,8 @@ All notable curation changes are documented here.
 
 ## 2026-12-12
 
-- Retitled the collection **Awesome Low-Light Image Super-Resolution** and added an illustrated input–target comparison.
+- Retitled the collection **Awesome Low-Light Image Super-Resolution** and paired two resolutions of the same Shanghai night photograph in the header.
+- Updated the single-image reading guide to feature DeLang-SR, UltraIS, BrZoNet and TriCo.
 - Moved the four paper tracks ahead of the research map, condensed the tables and preserved links to all 49 papers and seven dataset or protocol entries.
 - Kept the previous layout accessible through the README. The literature search date remains 11 December 2026.
 

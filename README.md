@@ -10,7 +10,7 @@
 
 Papers, code and datasets for recovering fine detail from dark, low-resolution images and video.
 
-<p><img src="assets/low-light-sr.svg" width="100%" alt="Task illustration, not an experimental result: a dark, pixelated lighthouse beside the same scene at normal exposure and high resolution."></p>
+<p><img src="assets/low-light-sr.svg" width="100%" alt="Shanghai at night: an enlarged 120 × 80 thumbnail on the left and a 960 × 640 reference of the same photograph on the right."></p>
 
 **[Single&nbsp;image](#single-image)** &ensp; **[Burst,&nbsp;video&nbsp;&amp;&nbsp;events](#burst-video-and-events)** &ensp; **[Faces](#faces)** &ensp; **[Specialized](#specialized-imaging)** &ensp; **[Datasets](#datasets-and-benchmarks)** &ensp; **[Methods](#research-map)**
 
@@ -25,7 +25,7 @@ Last search: [11 Dec 2026](CHANGELOG.md) · **21 papers from 2026**
 <details>
 <summary>How to read the tables</summary>
 
-Papers are sorted by publication year, newest first. An online-first article may already have a later issue year. The lighthouse is a task illustration, not a model output.
+Papers are sorted by publication year, newest first. An online-first article may already have a later issue year.
 
 - **Code** links to an implementation released by the authors. **Repository** means an author repository exists but the implementation is incomplete.
 - **Announced** means the authors plan to release code. **On request** means they ask readers to contact them.
@@ -37,7 +37,7 @@ Papers are sorted by publication year, newest first. An online-first article may
 
 ### Single image
 
-For a first look, compare [RELIEF](https://vbn.aau.dk/files/751780650/relief_scia2023_camera_ready.pdf), [BrZoNet](https://doi.org/10.1609/aaai.v38i7.28515), [TriCo](https://doi.org/10.1145/3664647.3681682) and [RASR](https://doi.org/10.3390/s26185811).
+For a first look, compare [DeLang-SR](https://arxiv.org/abs/2611.10485), [UltraIS](https://doi.org/10.1109/TNNLS.2024.3409056), [BrZoNet](https://doi.org/10.1609/aaai.v38i7.28515) and [TriCo](https://doi.org/10.1145/3664647.3681682).
 
 | Year | Paper and approach | Links |
 |:---:|:---|:---|
@@ -191,3 +191,5 @@ To suggest a paper or correct an entry, include a publication link and any offic
 ## License
 
 The bibliography and original text are released under [CC0 1.0](LICENSE). Linked papers, code, datasets and images retain their own licenses and copyrights.
+
+The header shows two sizes of [Jakub Tomasik’s Shanghai night photograph](https://unsplash.com/photos/shanghai-skyline-at-night-i0ikEhrUgh0) (Unsplash License). Neither panel is a model output.
