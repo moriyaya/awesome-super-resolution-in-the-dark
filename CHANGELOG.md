@@ -2,6 +2,12 @@
 
 All notable curation changes are documented here.
 
+## 2026-12-12
+
+- Retitled the collection **Awesome Low-Light Image Super-Resolution** and added an illustrated input–target comparison.
+- Moved the four paper tracks ahead of the research map, condensed the tables and preserved links to all 49 papers and seven dataset or protocol entries.
+- Kept the previous layout accessible through the README. The literature search date remains 11 December 2026.
+
 ## 2026-12-11
 
 - Added two 2026 specialized papers with nighttime ×8 thermal or infrared SR evaluations. Marked CAHPFNet-ThermalSR's author repository as README-only.

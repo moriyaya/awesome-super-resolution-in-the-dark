@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping maintain Awesome Super-Resolution in the Dark.
+Thank you for helping maintain Awesome Low-Light Image Super-Resolution.
 
 ## Inclusion criteria
 
@@ -10,9 +10,17 @@ A paper should explicitly study spatial super-resolution under low-light, dark, 
 
 1. Search the README for the title, DOI, and method name to avoid duplicates.
 2. Prefer the publisher, conference, DOI, or arXiv page as the paper link.
-3. Link only author-maintained code as **Code**. Label repositories without the promised implementation as **Announced**.
+3. Use **Code** for an author release, **Repository** for a minimal repository, and **Announced** for a promised release. See the [resource labels](MAINTENANCE.md#status-vocabulary).
 4. Verify the publication year and venue. Distinguish a preprint from a peer-reviewed publication.
 5. Add the item to the most specific section and preserve reverse chronological order.
+
+## README format
+
+Use one row per work. Link the full title, put the venue and a short description beneath it, and keep official resources in the last column. Omit the method tag if no name is given.
+
+```markdown
+| Year | [Full title](paper-url)<br>**Venue** · `Method` · One-line description | [Code](author-repository-url) |
+```
 
 ## Pull request format
 
