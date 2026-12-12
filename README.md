@@ -192,4 +192,4 @@ To suggest a paper or correct an entry, include a publication link and any offic
 
 The bibliography and original text are released under [CC0 1.0](LICENSE). Linked papers, code, datasets and images retain their own licenses and copyrights.
 
-The header shows two sizes of [Jakub Tomasik’s Shanghai night photograph](https://unsplash.com/photos/shanghai-skyline-at-night-i0ikEhrUgh0) (Unsplash License). Neither panel is a model output.
+The header shows [Shanghai at night](https://images.unsplash.com/photo-1790026988620-47dab6c4ef64?w=960&fm=jpg&q=88) by Jakub Tomasik (Unsplash License, photo `i0ikEhrUgh0`). Both panels show the same photograph at different resolutions, not model outputs.
