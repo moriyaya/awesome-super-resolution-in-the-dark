@@ -2,6 +2,13 @@
 
 All notable curation changes are documented here.
 
+## 2026-12-18
+
+- Added 13 papers (62 total, 24 with a 2026 publication year). The IEEE GCCE paper covers low-light video SR. DSJRFormer was available online in December 2026 and is listed under its February 2027 issue.
+- Backfilled three single-image studies, the ICIP RGB/NIR study, three face SR papers and four specialized evaluations covering ExDark, structural monitoring and low-light sensors.
+- Corrected the LSR DOI in both tables, restored the DiffLLFace and LFRNet title prefixes and linked DTP to its current author repository.
+- Marked SRRIIE code and data as announced, not released. Linked the IEFSR implementation and flagged the missing generator checkpoint.
+
 ## 2026-12-12
 
 - Retitled the collection **Awesome Low-Light Image Super-Resolution** and paired two resolutions of the same Shanghai night photograph in the header.
