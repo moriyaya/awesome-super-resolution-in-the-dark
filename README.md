@@ -5,8 +5,8 @@
 # Awesome Low-Light Image Super-Resolution
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/Papers-62-287D83?style=flat-square&labelColor=243B53)](#papers-by-setting)
-[![Datasets and protocols](https://img.shields.io/badge/Datasets-7-287D83?style=flat-square&labelColor=243B53)](#datasets-and-benchmarks)
+[![Papers](https://img.shields.io/badge/Papers-65-287D83?style=flat-square&labelColor=243B53)](#papers-by-setting)
+[![Datasets and protocols](https://img.shields.io/badge/Datasets-8-287D83?style=flat-square&labelColor=243B53)](#datasets-and-benchmarks)
 
 Papers, code and datasets for recovering fine detail from dark, low-resolution images and video.
 
@@ -20,7 +20,7 @@ Papers, code and datasets for recovering fine detail from dark, low-resolution i
 
 ## Papers by setting
 
-Last search: [18 Dec 2026](CHANGELOG.md) · **24 papers from 2026**
+Last search: [25 Dec 2026](CHANGELOG.md) · **26 papers from 2026**
 
 <details>
 <summary>How to read the tables</summary>
@@ -55,7 +55,7 @@ For a first look, compare [DeLang-SR](https://arxiv.org/abs/2611.10485), [UltraI
 | 2025 | [A Dual-Stream-Modulated Learning Framework for Illuminating and Super-Resolving Ultra-Dark Images](https://doi.org/10.1109/TNNLS.2024.3409056)<br>**IEEE TNNLS** · `UltraIS` · Dual streams for illumination, semantics and spatial detail | [Code](https://github.com/moriyaya/UltraIS) |
 | 2025 | [Progressive Edge-Aware Interactive Network for Multi-Degraded Low-Light Image Enhancement](https://www.ejournal.org.cn/en/article/doi/10.12263/DZXB.20240375)<br>**Acta Electronica Sinica** · `PEIE-Net` · Edge-aware restoration evaluated on RELLISUR | — |
 | 2025 | [Super-Resolution Enhancement of Low-Light Photography Using Generative Adversarial Networks](https://doi.org/10.1109/ETNCC66224.2025.11299780)<br>**IEEE ETNCC** · Adversarial training on low-light photographs paired with high-resolution references | — |
-| 2024 | [Joint Single Image Low-light Enhancement and Super-resolution via Cross-scale Transformer-based Conditional Flow](https://arxiv.org/abs/2402.18871)<br>**arXiv** · `LoLiSRFlow` · Conditional flow models multiple plausible reconstructions | [Repository](https://github.com/Yueziyu/LoLiSRFlow) |
+| 2024 | [LoLiSRFlow: Joint Single Image Low-light Enhancement and Super-resolution via Cross-scale Transformer-based Conditional Flow](https://arxiv.org/abs/2402.18871)<br>**arXiv** · `LoLiSRFlow` · Conditional flow models multiple plausible reconstructions | [Repository](https://github.com/Yueziyu/LoLiSRFlow) |
 | 2024 | [Joint Image Super-resolution and Low-light Enhancement in the Dark](https://openaccess.thecvf.com/content/ACCV2024/html/Zhou_Joint_Image_Super-resolution_and_Low-light_Enhancement_in_the_Dark_ACCV_2024_paper.html)<br>**ACCV** · `JSLNet` · Cross-frequency fusion of paired RAW and sRGB inputs | [Code & data](https://github.com/flyhu2/DarkSR) |
 | 2024 | [Enhancing Images with Coupled Low-Resolution and Ultra-Dark Degradations: A Tri-level Learning Framework](https://doi.org/10.1145/3664647.3681682)<br>**ACM MM** · `TriCo` · Tri-level cooperative optimization, PGR training and IHEM | [Code](https://github.com/moriyaya/TriCo) |
 | 2024 | [Learning Multi-Granularity Semantic Interactive Representation for Joint Low-Light Image Enhancement and Super-Resolution](https://doi.org/10.1016/j.inffus.2024.102467)<br>**Information Fusion** · `MSIRNet` · Semantic features and codebook priors for fine detail | [Code](https://github.com/liushh39/MSIRNet) |
@@ -68,6 +68,7 @@ For a first look, compare [DeLang-SR](https://arxiv.org/abs/2611.10485), [UltraI
 | 2023 | [Joint Low-Light Image Enhancement and Super-Resolution with Transformers](https://vbn.aau.dk/files/751780650/relief_scia2023_camera_ready.pdf)<br>**SCIA** · `RELIEF` · Hierarchical Transformer with cross-shaped attention | — |
 | 2023 | [基于流模型的低照度超分辨率重建 (Flow-Based Low-Light Super-Resolution Reconstruction)](https://cjournal.hep.com.cn/1000-5846/CN/10.16197/j.cnki.lnunse.2023.03.009)<br>**Journal of Liaoning University (Natural Sciences Edition)** · Conditional normalizing flow from low-light LR to normal-light HR | — |
 | 2022 | [LSR: Lightening Super-Resolution Deep Network for Low-Light Image Enhancement](https://doi.org/10.1016/j.neucom.2022.07.058)<br>**Neurocomputing** · `LSR` · Iterative back-projection for brightening and SR | — |
+| 2022 | [颜色恢复和边缘保持的低照度图像超分辨率重建方法 (Super resolution of low illumination image based on color restoration and edge preserving)](https://www.arocmag.cn/abs/2021.08.0336)<br>**Application Research of Computers** · Anchored neighborhood regression with color restoration and edge-preserving illumination correction | — |
 
 [↑ Back to top](#awesome-low-light-image-super-resolution)
 
@@ -81,7 +82,7 @@ Burst methods combine multiple frames into one image. Video methods restore a se
 |:---:|:---|:---|
 | 2026 | [Unified Progressive Framework for Low-Light Video Restoration and Super-Resolution](https://doi.org/10.1109/GCCE70022.2026.11819878)<br>**IEEE GCCE** · Progressive restoration and super-resolution of low-light video | — |
 | 2026 | [Seeing the Unseen: Zooming in the Dark with Event Cameras](https://doi.org/10.1609/aaai.v40i7.37478)<br>**AAAI** · `RetinexEVSR` · Low-light RGB video and events → high-resolution video | [Code](https://github.com/DachunKai/RetinexEVSR) |
-| 2026 | [VSRELL: A Simple Baseline for Video Super-Resolution and Enhancement in Low-Light Environment](https://openaccess.thecvf.com/content/CVPR2026/html/Hui_VSRELL_A_Simple_Baseline_for_Video_Super-Resolution_and_Enhancement_in_CVPR_2026_paper.html)<br>**CVPR** · `VSRELL` · Dark, low-resolution video → well-lit, high-resolution video | [Announced](https://github.com/373hdj/VSRELL) |
+| 2026 | [VSRELL: A Simple Baseline for Video Super-Resolution and Enhancement in Low-Light Environment](https://openaccess.thecvf.com/content/CVPR2026/html/Hui_VSRELL_A_Simple_Baseline_for_Video_Super-Resolution_and_Enhancement_in_CVPR_2026_paper.html)<br>**[CVPR](https://doi.org/10.1109/CVPR54509.2026.01526)** · `VSRELL` · Dark, low-resolution video → well-lit, high-resolution video | [Announced](https://github.com/373hdj/VSRELL) |
 | 2025 | [Burst Image Restoration and Enhancement](https://doi.org/10.1109/TPAMI.2024.3356188)<br>**IEEE TPAMI** · `BIRE / BIPNet` · Low-light RAW burst SR evaluated on SID-SR | [Code](https://github.com/akshaydudhane16/BIPNet) |
 | 2023 | [Deep Parametric 3D Filters for Joint Video Denoising and Illumination Enhancement in Video Super Resolution](https://doi.org/10.1609/aaai.v37i3.25409)<br>**AAAI** · `DP3DF` · Joint video denoising, illumination enhancement and upscaling | [Code](https://github.com/xiaogang00/DP3DF) |
 | 2023 | [Dual Feature Enhanced Video Super-Resolution Network Based on Low-Light Scenarios](https://doi.org/10.1016/j.image.2023.116984)<br>**Signal Processing: Image Communication** · `DFEVSR` · Super-resolution for low-light industrial video | — |
@@ -120,6 +121,7 @@ These papers use different sensors, outputs or evaluation protocols. Their resul
 | Year | Paper and approach | Links |
 |:---:|:---|:---|
 | 2027 | [Dual-sparse joint restoration transformer for nighttime tugboat imagery](https://doi.org/10.1016/j.oceaneng.2026.129881)<br>**Ocean Engineering** (online 2026) · `DSJRFormer` · Joint brightening and ×2/×4 SR on RELLISUR and nighttime tugboat imagery | — |
+| 2026 | [Beyond the Cover: Motion Alignment Meets Reference-Guided Refinement for Live Photo Enhancement](https://arxiv.org/abs/2612.35101)<br>**arXiv** · `LiveMoRe` · Reference-guided ×2 SR of the center frame in a nine-frame clip, including nighttime scenes | [Code & data](https://github.com/huzit123/LiveMoRe) |
 | 2026 | [Enhancement of Measurement Distance in Vision Sensor-Based System Using Super-Resolution for Dynamic Response Measurement Under Low-Illumination Conditions](https://doi.org/10.3390/s26216944)<br>**Sensors** · ×4 RealSR for structural displacement tracking at 120 lux | — |
 | 2026 | [Enhancing object detection accuracy in visually challenging scenarios using super-resolution](https://doi.org/10.1016/j.jocs.2026.102848)<br>**Journal of Computational Science** · SR before object detection on ExDark images downsampled by a factor of four | — |
 | 2026 | [Content Adaptive Hierarchical Parallel Feature Extraction Network for guided thermal image super resolution](https://doi.org/10.1016/j.infrared.2026.106913)<br>**Infrared Physics & Technology** · RGB-guided ×8 thermal SR on MFNet Night | [Repository](https://github.com/hvxxeo927/CAHPFNet-ThermalSR)<br>README only |
@@ -129,6 +131,7 @@ These papers use different sensors, outputs or evaluation protocols. Their resul
 | 2026 | [Unfolding Degradation-Aware Transformer for Low-Light Hyperspectral Image Super-Resolution](https://doi.org/10.1109/TCI.2026.3677782)<br>**IEEE TCI** · Hyperspectral and multispectral fusion under low illumination | — |
 | 2026 | [GenMFSR: Generative Multi-Frame Image Restoration and Super-Resolution](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Weligampola_GenMFSR_Generative_Multi-Frame_Image_Restoration_and_Super-Resolution_CVPRW_2026_paper.html)<br>**CVPRW (NTIRE)** · Joint RAW burst denoising, demosaicing and SR, including low-light scenes | [Preprint](https://arxiv.org/abs/2603.19187) |
 | 2026 | [Physics-driven cascaded low-light full-color imaging under extreme light conditions](https://doi.org/10.1016/j.optlaseng.2025.109556)<br>**Optics and Lasers in Engineering** · Custom camera with point-spread-function-guided SR | — |
+| 2026 | [Learning a joint mutual-guidance enhancement network for degraded low-light color image and low-resolution depth map](https://doi.org/10.1016/j.engappai.2025.113212)<br>**Engineering Applications of Artificial Intelligence** · `JMENet` · Joint low-light RGB enhancement and depth map SR (×4, ×8, ×16) | [Code](https://github.com/mdcnn/JMENet) |
 | 2025 | [ESR-LEFuse: Hybrid Infrared and Visible Image Fusion and Super Resolution for Low-Light Imaging](https://doi.org/10.1109/ICSPS66615.2025.11347923)<br>**IEEE ICSPS** · Joint infrared–visible fusion and ×4 SR for nighttime imaging | — |
 | 2024 | [Scene recovery: Combining visual enhancement and resolution improvement](https://doi.org/10.1016/j.patcog.2024.110529)<br>**Pattern Recognition** · Variational restoration across degradations including low illumination | — |
 | 2022 | [High Dynamic Range and Super-Resolution from Raw Image Bursts](https://doi.org/10.1145/3528223.3530180)<br>**ACM TOG / SIGGRAPH** · Joint HDR and ×4 SR on bracketed RAW bursts, including night scenes | [Project](https://teboli.github.io/hdr_sr_raw_burst/) |
@@ -150,6 +153,7 @@ These papers use different sensors, outputs or evaluation protocols. Their resul
 | **SRRIIE**<br>2024 | 4,800 real RAW pairs, −6 to 0 EV and ISO 50–12,800 | [Paper](https://arxiv.org/abs/2410.12961)<br>[Announced](https://github.com/Yaofang-Liu/Super-Resolving) |
 | **SID-SR**<br>2025 | ×4 low-light RAW burst protocol derived from SID | [BIRE](https://doi.org/10.1109/TPAMI.2024.3356188) |
 | **SDSD / SDE / RELED**<br>2026 | Low-light RGB video and event protocols | [RetinexEVSR](https://github.com/DachunKai/RetinexEVSR) |
+| **LiveSpectrum-1.6K**<br>2026 | 1,605 smartphone Live Photos across day and night scenes; 1,284 training and 321 test samples | [Paper](https://arxiv.org/abs/2612.35101)<br>[Dataset](https://github.com/huzit123/LiveMoRe#dataset) |
 
 <a name="evaluation-notes"></a>
 

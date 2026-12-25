@@ -2,6 +2,13 @@
 
 All notable curation changes are documented here.
 
+## 2026-12-25
+
+- Added three papers (65 total, 26 listed under 2026) and one dataset (eight datasets and protocols).
+- Added LiveMoRe as an arXiv preprint with nighttime Live Photo results and linked its LiveSpectrum-1.6K dataset. Added JMENet under specialized imaging: it enhances RGB images and super-resolves depth maps.
+- Backfilled Guo et al. (Application Research of Computers, 2022) on low-light SR with color restoration and edge preservation.
+- Linked the IEEE proceedings DOI for VSRELL while retaining the CVF paper and announced code status. Restored the LoLiSRFlow title prefix from arXiv.
+
 ## 2026-12-18
 
 - Added 13 papers (62 total, 24 with a 2026 publication year). The IEEE GCCE paper covers low-light video SR. DSJRFormer was available online in December 2026 and is listed under its February 2027 issue.
