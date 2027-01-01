@@ -5,7 +5,7 @@
 # Awesome Low-Light Image Super-Resolution
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/Papers-65-287D83?style=flat-square&labelColor=243B53)](#papers-by-setting)
+[![Papers](https://img.shields.io/badge/Papers-70-287D83?style=flat-square&labelColor=243B53)](#papers-by-setting)
 [![Datasets and protocols](https://img.shields.io/badge/Datasets-8-287D83?style=flat-square&labelColor=243B53)](#datasets-and-benchmarks)
 
 Papers, code and datasets for recovering fine detail from dark, low-resolution images and video.
@@ -20,7 +20,7 @@ Papers, code and datasets for recovering fine detail from dark, low-resolution i
 
 ## Papers by setting
 
-Last search: [25 Dec 2026](CHANGELOG.md) · **26 papers from 2026**
+Last search: [1 Jan 2027](CHANGELOG.md) · **2 papers in 2027 issues** · **26 papers from 2026**
 
 <details>
 <summary>How to read the tables</summary>
@@ -55,6 +55,7 @@ For a first look, compare [DeLang-SR](https://arxiv.org/abs/2611.10485), [UltraI
 | 2025 | [A Dual-Stream-Modulated Learning Framework for Illuminating and Super-Resolving Ultra-Dark Images](https://doi.org/10.1109/TNNLS.2024.3409056)<br>**IEEE TNNLS** · `UltraIS` · Dual streams for illumination, semantics and spatial detail | [Code](https://github.com/moriyaya/UltraIS) |
 | 2025 | [Progressive Edge-Aware Interactive Network for Multi-Degraded Low-Light Image Enhancement](https://www.ejournal.org.cn/en/article/doi/10.12263/DZXB.20240375)<br>**Acta Electronica Sinica** · `PEIE-Net` · Edge-aware restoration evaluated on RELLISUR | — |
 | 2025 | [Super-Resolution Enhancement of Low-Light Photography Using Generative Adversarial Networks](https://doi.org/10.1109/ETNCC66224.2025.11299780)<br>**IEEE ETNCC** · Adversarial training on low-light photographs paired with high-resolution references | — |
+| 2025 | [Exploring Scalable Unified Modeling for General Low-Level Vision](https://arxiv.org/abs/2507.14801)<br>**arXiv** · `GenLV` · Visual prompting for real low-light SR on RELLISUR (Table VI, task 45) | [Code](https://github.com/chxy95/GenLV/tree/main/extended_version)<br>[Weights](https://huggingface.co/Kaiwen-Zhu/GenLV/tree/main/GenLV-101/ckpt) |
 | 2024 | [LoLiSRFlow: Joint Single Image Low-light Enhancement and Super-resolution via Cross-scale Transformer-based Conditional Flow](https://arxiv.org/abs/2402.18871)<br>**arXiv** · `LoLiSRFlow` · Conditional flow models multiple plausible reconstructions | [Repository](https://github.com/Yueziyu/LoLiSRFlow) |
 | 2024 | [Joint Image Super-resolution and Low-light Enhancement in the Dark](https://openaccess.thecvf.com/content/ACCV2024/html/Zhou_Joint_Image_Super-resolution_and_Low-light_Enhancement_in_the_Dark_ACCV_2024_paper.html)<br>**ACCV** · `JSLNet` · Cross-frequency fusion of paired RAW and sRGB inputs | [Code & data](https://github.com/flyhu2/DarkSR) |
 | 2024 | [Enhancing Images with Coupled Low-Resolution and Ultra-Dark Degradations: A Tri-level Learning Framework](https://doi.org/10.1145/3664647.3681682)<br>**ACM MM** · `TriCo` · Tri-level cooperative optimization, PGR training and IHEM | [Code](https://github.com/moriyaya/TriCo) |
@@ -63,6 +64,7 @@ For a first look, compare [DeLang-SR](https://arxiv.org/abs/2611.10485), [UltraI
 | 2024 | [Collaborative Brightening and Amplification of Low-Light Imagery via Bi-Level Adversarial Learning](https://www.sciencedirect.com/science/article/pii/S0031320324003091)<br>**Pattern Recognition** · `CollaBA` · Parallel paths for brightening and upscaling | [Code](https://github.com/moriyaya/CollaBA) |
 | 2024 | [Unveiling Details in the Dark: Simultaneous Brightening and Zooming for Low-Light Image Enhancement](https://doi.org/10.1609/aaai.v38i7.28515)<br>**AAAI** · `BrZoNet` · Retinex decomposition with interacting Siamese branches | [Code](https://github.com/Yueziyu/BrZoNet) |
 | 2024 | [Super-Resolving Real-world Image Illumination Enhancement: A New Dataset and a Conditional Diffusion Model](https://arxiv.org/abs/2410.12961)<br>**arXiv** · `SRRIIE` · Real RAW benchmark and conditional diffusion | [Announced](https://github.com/Yaofang-Liu/Super-Resolving) |
+| 2024 | [Multiscale network combined with multiloss optimization for low-light image super-resolution reconstruction](https://doi.org/10.1117/12.3048271)<br>**ICCVDM** · Multiscale feature fusion with perceptual and edge losses | — |
 | 2023 | [Bridge the Vision Gap From Field to Command: A Deep Learning Network Enhancing Illumination and Details](https://doi.org/10.1109/BMSB58369.2023.10211304)<br>**IEEE BMSB** · `NEID` · Two branches combine light enhancement and detail recovery for ×2 SR | [Preprint](https://arxiv.org/abs/2101.08039) |
 | 2023 | [Joint Low-light Enhancement and Super Resolution with Image Underexposure Level Guidance](https://proceedings.bmvc2023.org/46/)<br>**BMVC** · `JLSN` · Underexposure estimates guide multi-scale sampling | — |
 | 2023 | [Joint Low-Light Image Enhancement and Super-Resolution with Transformers](https://vbn.aau.dk/files/751780650/relief_scia2023_camera_ready.pdf)<br>**SCIA** · `RELIEF` · Hierarchical Transformer with cross-shaped attention | — |
@@ -134,10 +136,13 @@ These papers use different sensors, outputs or evaluation protocols. Their resul
 | 2026 | [Learning a joint mutual-guidance enhancement network for degraded low-light color image and low-resolution depth map](https://doi.org/10.1016/j.engappai.2025.113212)<br>**Engineering Applications of Artificial Intelligence** · `JMENet` · Joint low-light RGB enhancement and depth map SR (×4, ×8, ×16) | [Code](https://github.com/mdcnn/JMENet) |
 | 2025 | [ESR-LEFuse: Hybrid Infrared and Visible Image Fusion and Super Resolution for Low-Light Imaging](https://doi.org/10.1109/ICSPS66615.2025.11347923)<br>**IEEE ICSPS** · Joint infrared–visible fusion and ×4 SR for nighttime imaging | — |
 | 2024 | [Scene recovery: Combining visual enhancement and resolution improvement](https://doi.org/10.1016/j.patcog.2024.110529)<br>**Pattern Recognition** · Variational restoration across degradations including low illumination | — |
+| 2024 | [Super-resolution reconstruction for low-light imaging using intensified CMOS camera: SNR analysis and algorithm improvement](https://doi.org/10.1117/12.3037336)<br>**SPIE Optoelectronic Imaging and Multimedia Technology XI** · Spectral SNR analysis and iterative back-projection for intensified CMOS images | — |
+| 2023 | [Super-resolution reconstruction for extremely low-light imaging by using intensified CCD or CMOS camera](https://doi.org/10.1117/12.2641587)<br>**SPIE Optoelectronic Imaging and Multimedia Technology IX** · Subpixel fusion of moonlit frames from intensified CCD or CMOS cameras | — |
 | 2022 | [High Dynamic Range and Super-Resolution from Raw Image Bursts](https://doi.org/10.1145/3528223.3530180)<br>**ACM TOG / SIGGRAPH** · Joint HDR and ×4 SR on bracketed RAW bursts, including night scenes | [Project](https://teboli.github.io/hdr_sr_raw_burst/) |
 | 2022 | [JSENet: A Deep Convolutional Neural Network for Joint Image Super-Resolution and Enhancement](https://doi.org/10.1016/j.neucom.2021.12.071)<br>**Neurocomputing** · General contrast and color enhancement with SR, not specific to low light | — |
 | 2021 | [Low-Light-Level Image Super-Resolution Reconstruction Based on a Multi-Scale Features Extraction Network](https://doi.org/10.3390/photonics8080321)<br>**Photonics** · Low-light detector with grayscale reconstruction and colorization | — |
 | 2021 | [Super resolution reconstruction of low light level image based on the feature extraction convolution neural network](https://doi.org/10.1117/12.2586449)<br>**SPIE Computational Imaging VI** · Visible-light features guide SR of nighttime low-light detector images | — |
+| 2021 | [Super-resolution of wide-field infrared and low light level images using convolutional networks](https://doi.org/10.1117/12.2606565)<br>**AOPC** · SRCNN training data comparison on wide-field infrared and low-light images | — |
 | 2018 | [Low-light-level image super-resolution reconstruction based on iterative projection photon localization algorithm](https://doi.org/10.1117/1.JEI.27.1.013026)<br>**Journal of Electronic Imaging** · Iterative photon localization for intensified CCD images | — |
 
 [↑ Back to top](#awesome-low-light-image-super-resolution)

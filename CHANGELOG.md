@@ -2,6 +2,12 @@
 
 All notable curation changes are documented here.
 
+## 2027-01-01
+
+- Backfilled five papers from 2021–2025 (70 total). The two 2027 issue entries were already online in 2026; the 2026 count remains 26.
+- Added Liu et al. (ICCVDM 2024) on multiscale low-light SR and the GenLV extension (arXiv 2025). Table VI, task 45 reports real low-light SR on RELLISUR. Linked the authors' extended implementation and checkpoints.
+- Added three specialized studies: Chen et al. (AOPC 2021) on wide-field imagery and Zhao et al. (SPIE 2023, 2024) on intensified cameras. The two SPIE papers cover subpixel fusion and spectral SNR analysis, respectively.
+
 ## 2026-12-25
 
 - Added three papers (65 total, 26 listed under 2026) and one dataset (eight datasets and protocols).
